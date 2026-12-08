@@ -1,0 +1,17 @@
+task,feature,label,muscle_groups,n,r_partial,p,p_fdr,expected,concordant
+10MWRT,10mwrt_hip_rom,Hip flex-ext ROM [ ° ],"Plantarflexors, hip extensors",16,-0.759,0.001,0.017,−,True
+10MWRT,10mwrt_mean_max_ka,Peak knee flexion [ ° ],"Knee extensors, hip extensors",16,-0.657,0.008,0.041,−,True
+10MWRT,10mwrt_stride_len,Stride length [ m ],"Plantarflexors, hip extensors",16,-0.438,0.103,0.222,−,True
+10MWRT,10mwrt_ankle_elev,Ankle height in swing [ m ],"Hip flexors, plantarflexors",16,-0.414,0.125,0.222,−,True
+10MWRT,10mwrt_trunk_fwd_lean,Forward trunk lean [ ° ],"Knee extensors, hip extensors",16,-0.287,0.299,0.399,−,True
+10MWRT,10mwrt_pelvis_tilt_mean,Mean pelvic tilt [ ° ],"Hip flexors, hip extensors",16,0.168,0.548,0.627,+,True
+10MWT,10mwt_peak_ankle_pf,Peak plantarflexion [ ° ],"Plantarflexors, dorsiflexors",18,0.465,0.06,0.192,+,True
+10MWT,10mwt_com_sway,Center-of-mass sway [ m/s ],Hip abductors,18,0.413,0.099,0.222,+,True
+10MWT,10mwt_ankle_elev,Ankle height in swing [ m ],"Dorsiflexors, hip flexors",18,0.3,0.241,0.351,+,True
+10MWT,10mwt_mean_ptp_hip_add,Hip adduction range [ ° ],Hip abductors,18,-0.034,0.897,0.897,+,False
+5xSTS,5xsts_stance_width,Stance width [ m ],"Knee extensors, hip abductors, hip adductors",19,0.639,0.004,0.035,+,True
+5xSTS,5xsts_knee_rom,Knee flex-ext ROM [ ° ],"Knee extensors, hip extensors",19,-0.451,0.06,0.192,−,True
+5xSTS,5xsts_lean_max,Trunk lean [ ° ],"Hip flexors, hip extensors, knee extensors",19,-0.385,0.115,0.222,+,False
+5xSTS,5xsts_lumbar_bend_rom,Trunk side-bend ROM [ ° ],"Hip abductors, hip adductors",19,-0.356,0.147,0.235,+,False
+TUG Cone,tug_cone_turn_lumbar_bend_rom,Turn trunk side-bend ROM [ ° ],"Hip abductors, plantarflexors",16,0.187,0.504,0.621,+,True
+TUG Cone,tug_cone_turn_avel,Turn angular velocity [ °/s ],"Hip abductors, plantarflexors",16,0.053,0.852,0.897,−,False
